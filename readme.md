@@ -85,8 +85,3 @@ This project is licensed under the MIT License — see the LICENSE file for deta
 
 ---
 
-If you want, I can also:
-- Add a short screenshot to the README
-- Replace placeholder demo links and contact anchors
-- Shorten or expand sections (features, animations, checklist)
-
